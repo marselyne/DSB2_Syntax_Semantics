@@ -1,0 +1,5 @@
+ivan.ivanov@corp.com
+petr.petrov@corp.com
+john.snow@corp.com
+daenerys.targaryen@corp.com
+tyrion.lannister@corp.com
